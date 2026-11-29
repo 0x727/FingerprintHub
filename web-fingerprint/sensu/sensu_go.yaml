@@ -1,0 +1,25 @@
+id: sensu_go
+info:
+  name: sensu_go
+  author: cn-kali-team
+  tags: detect,tech,sensu_go
+  severity: info
+  metadata:
+    fofa-query:
+    - icon_hash="-749942143" || body="sensu"
+    product: sensu_go
+    shodan-query:
+    - http.favicon.hash:-749942143
+    vendor: sensu
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - sensu
+  - type: favicon
+    hash:
+    - '-749942143'
