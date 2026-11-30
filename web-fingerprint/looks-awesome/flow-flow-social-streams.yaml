@@ -1,0 +1,22 @@
+id: flow-flow-social-streams
+info:
+  name: flow-flow-social-streams
+  author: cn-kali-team
+  tags: detect,tech,flow-flow-social-streams
+  severity: info
+  metadata:
+    fofa-query:
+    - body="flow-flow-social-streams"
+    product: flow-flow-social-streams
+    shodan-query:
+    - http.html:"flow-flow-social-streams"
+    vendor: looks-awesome
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - flow-flow-social-streams

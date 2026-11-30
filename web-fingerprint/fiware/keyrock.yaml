@@ -1,0 +1,22 @@
+id: keyrock
+info:
+  name: keyrock
+  author: cn-kali-team
+  tags: detect,tech,keyrock
+  severity: info
+  metadata:
+    fofa-query:
+    - body="idm keyrock"
+    product: keyrock
+    shodan-query:
+    - http.html:"idm keyrock"
+    vendor: fiware
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - idm keyrock

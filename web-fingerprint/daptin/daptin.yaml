@@ -1,0 +1,22 @@
+id: daptin
+info:
+  name: daptin
+  author: cn-kali-team
+  tags: detect,tech,daptin
+  severity: info
+  metadata:
+    fofa-query:
+    - title="daptin"
+    product: daptin
+    shodan-query:
+    - http.title:"daptin"
+    vendor: daptin
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>daptin.*?</title>

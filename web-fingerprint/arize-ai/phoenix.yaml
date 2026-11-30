@@ -1,0 +1,22 @@
+id: phoenix
+info:
+  name: phoenix
+  author: cn-kali-team
+  tags: detect,tech,phoenix
+  severity: info
+  metadata:
+    fofa-query:
+    - body="arize phoenix"
+    product: phoenix
+    shodan-query:
+    - http.html:"arize phoenix"
+    vendor: arize-ai
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - arize phoenix
