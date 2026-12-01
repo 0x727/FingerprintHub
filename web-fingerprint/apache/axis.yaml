@@ -1,0 +1,22 @@
+id: axis
+info:
+  name: axis
+  author: cn-kali-team
+  tags: detect,tech,axis
+  severity: info
+  metadata:
+    fofa-query:
+    - body="apache axis"
+    product: axis
+    shodan-query:
+    - http.html:"apache axis"
+    vendor: apache
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - apache axis

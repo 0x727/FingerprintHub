@@ -1,0 +1,22 @@
+id: wegia
+info:
+  name: wegia
+  author: cn-kali-team
+  tags: detect,tech,wegia
+  severity: info
+  metadata:
+    fofa-query:
+    - title="wegia"
+    product: wegia
+    shodan-query:
+    - title:"wegia"
+    vendor: wegia
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>wegia.*?</title>

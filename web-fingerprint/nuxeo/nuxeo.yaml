@@ -1,0 +1,22 @@
+id: nuxeo
+info:
+  name: nuxeo
+  author: cn-kali-team
+  tags: detect,tech,nuxeo
+  severity: info
+  metadata:
+    fofa-query:
+    - body="nuxeo platform" || title="nuxeo platform"
+    product: nuxeo
+    shodan-query:
+    - http.html:"nuxeo platform"
+    vendor: nuxeo
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - nuxeo platform

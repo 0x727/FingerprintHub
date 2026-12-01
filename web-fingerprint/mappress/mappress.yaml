@@ -1,0 +1,23 @@
+id: mappress
+info:
+  name: mappress
+  author: cn-kali-team
+  tags: detect,tech,mappress
+  severity: info
+  metadata:
+    fofa-query:
+    - body="wp-content/plugins/mappress-google-maps-for-wordpress"
+    product: mappress
+    shodan-query:
+    - http.html:"mappress-google-maps-for-wordpress"
+    vendor: mappress
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - mappress-google-maps-for-wordpress
+    - wp-content/plugins/mappress-google-maps-for-wordpress

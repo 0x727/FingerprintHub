@@ -1,0 +1,25 @@
+id: kroki
+info:
+  name: kroki
+  author: cn-kali-team
+  tags: detect,tech,kroki
+  severity: info
+  metadata:
+    fofa-query:
+    - title="kroki!"
+    - title="kroki"
+    product: kroki
+    shodan-query:
+    - http.title:"kroki!"
+    - title:"kroki"
+    vendor: yuzutech
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>kroki!.*?</title>
+    - (?mi)<title[^>]*>kroki.*?</title>

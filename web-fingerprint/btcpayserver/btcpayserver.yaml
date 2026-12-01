@@ -1,0 +1,22 @@
+id: btcpayserver
+info:
+  name: btcpayserver
+  author: cn-kali-team
+  tags: detect,tech,btcpayserver
+  severity: info
+  metadata:
+    fofa-query:
+    - title="btcpay server"
+    product: btcpayserver
+    shodan-query:
+    - http.title:"btcpay server"
+    vendor: btcpayserver
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>btcpay server.*?</title>

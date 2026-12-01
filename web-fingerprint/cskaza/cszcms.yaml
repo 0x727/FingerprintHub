@@ -1,0 +1,22 @@
+id: cszcms
+info:
+  name: cszcms
+  author: cn-kali-team
+  tags: detect,tech,cszcms
+  severity: info
+  metadata:
+    fofa-query:
+    - body="csz cms"
+    product: cszcms
+    shodan-query:
+    - http.html:"csz cms"
+    vendor: cskaza
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - csz cms

@@ -1,0 +1,20 @@
+id: postie
+info:
+  name: postie
+  author: cn-kali-team
+  tags: detect,tech,postie
+  severity: info
+  metadata:
+    fofa-query:
+    - body="wp-content/plugins/postie"
+    product: postie
+    vendor: postie
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - wp-content/plugins/postie

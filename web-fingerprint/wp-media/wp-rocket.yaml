@@ -1,0 +1,22 @@
+id: wp-rocket
+info:
+  name: wp-rocket
+  author: cn-kali-team
+  tags: detect,tech,wp-rocket
+  severity: info
+  metadata:
+    fofa-query:
+    - body="rocket_beacon_data"
+    product: wp-rocket
+    shodan-query:
+    - http.component:"wordpress"
+    vendor: wp-media
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - rocket_beacon_data
