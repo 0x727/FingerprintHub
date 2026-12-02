@@ -1,0 +1,22 @@
+id: miniorange-2-factor-authentication
+info:
+  name: miniorange-2-factor-authentication
+  author: cn-kali-team
+  tags: detect,tech,miniorange-2-factor-authentication
+  severity: info
+  metadata:
+    fofa-query:
+    - body="miniorange-2-factor-authentication"
+    product: miniorange-2-factor-authentication
+    shodan-query:
+    - http.component:"wordpress"
+    vendor: miniorange
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - miniorange-2-factor-authentication

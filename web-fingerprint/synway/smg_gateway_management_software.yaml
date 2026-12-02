@@ -1,0 +1,22 @@
+id: smg_gateway_management_software
+info:
+  name: smg_gateway_management_software
+  author: cn-kali-team
+  tags: detect,tech,smg_gateway_management_software
+  severity: info
+  metadata:
+    fofa-query:
+    - title="gateway management"
+    product: smg_gateway_management_software
+    shodan-query:
+    - http.title:"gateway management"
+    vendor: synway
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>gateway management.*?</title>

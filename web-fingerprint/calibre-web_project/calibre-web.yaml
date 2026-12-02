@@ -1,0 +1,22 @@
+id: calibre-web
+info:
+  name: calibre-web
+  author: cn-kali-team
+  tags: detect,tech,calibre-web
+  severity: info
+  metadata:
+    fofa-query:
+    - title="calibre-web"
+    product: calibre-web
+    shodan-query:
+    - http.title:"calibre-web"
+    vendor: calibre-web_project
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>calibre-web.*?</title>

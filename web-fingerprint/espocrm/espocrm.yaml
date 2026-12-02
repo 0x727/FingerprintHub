@@ -1,0 +1,22 @@
+id: espocrm
+info:
+  name: espocrm
+  author: cn-kali-team
+  tags: detect,tech,espocrm
+  severity: info
+  metadata:
+    fofa-query:
+    - body="powered by espocrm"
+    product: espocrm
+    shodan-query:
+    - html:"powered by espocrm"
+    vendor: espocrm
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - powered by espocrm

@@ -1,0 +1,22 @@
+id: laravel-crm
+info:
+  name: laravel-crm
+  author: cn-kali-team
+  tags: detect,tech,laravel-crm
+  severity: info
+  metadata:
+    fofa-query:
+    - title="krayin"
+    product: laravel-crm
+    shodan-query:
+    - http.title:"krayin"
+    vendor: krayin
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>krayin.*?</title>

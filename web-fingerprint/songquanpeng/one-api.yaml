@@ -1,0 +1,22 @@
+id: one-api
+info:
+  name: one-api
+  author: cn-kali-team
+  tags: detect,tech,one-api
+  severity: info
+  metadata:
+    fofa-query:
+    - title="one api"
+    product: one-api
+    shodan-query:
+    - http.title:"one api"
+    vendor: songquanpeng
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>one api.*?</title>

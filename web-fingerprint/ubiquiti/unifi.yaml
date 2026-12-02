@@ -1,0 +1,22 @@
+id: unifi
+info:
+  name: unifi
+  author: cn-kali-team
+  tags: detect,tech,unifi
+  severity: info
+  metadata:
+    fofa-query:
+    - title="unifi os"
+    product: unifi
+    shodan-query:
+    - html:"unifi os"
+    vendor: ubiquiti
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - unifi os

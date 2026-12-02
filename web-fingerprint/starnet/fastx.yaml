@@ -1,0 +1,22 @@
+id: fastx
+info:
+  name: fastx
+  author: cn-kali-team
+  tags: detect,tech,fastx
+  severity: info
+  metadata:
+    fofa-query:
+    - title="fastx"
+    product: fastx
+    shodan-query:
+    - http.title:"fastx"
+    vendor: starnet
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>fastx.*?</title>

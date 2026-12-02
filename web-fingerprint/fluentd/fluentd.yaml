@@ -1,0 +1,22 @@
+id: fluentd
+info:
+  name: fluentd
+  author: cn-kali-team
+  tags: detect,tech,fluentd
+  severity: info
+  metadata:
+    fofa-query:
+    - port="24220" && body="plugin_category"
+    product: fluentd
+    shodan-query:
+    - port:24220 http.html:"plugin_category"
+    vendor: fluentd
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - plugin_category

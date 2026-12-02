@@ -1,0 +1,25 @@
+id: tdengine
+info:
+  name: tdengine
+  author: cn-kali-team
+  tags: detect,tech,tdengine
+  severity: info
+  metadata:
+    fofa-query:
+    - body="no auth info input" || title="tdengine"
+    product: tdengine
+    shodan-query:
+    - http.html:"no auth info input"
+    vendor: tdengine
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - no auth info input
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>tdengine.*?</title>
