@@ -1,0 +1,22 @@
+id: wpguppy
+info:
+  name: wpguppy
+  author: cn-kali-team
+  tags: detect,tech,wpguppy
+  severity: info
+  metadata:
+    fofa-query:
+    - body="wp-content/plugins/wpguppy-lite"
+    product: wpguppy
+    shodan-query:
+    - http.html:"wp-content/plugins/wpguppy-lite"
+    vendor: amentotech
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - wp-content/plugins/wpguppy-lite

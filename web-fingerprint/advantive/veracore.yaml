@@ -1,0 +1,22 @@
+id: veracore
+info:
+  name: veracore
+  author: cn-kali-team
+  tags: detect,tech,veracore
+  severity: info
+  metadata:
+    fofa-query:
+    - body="v5fmsnet"
+    product: veracore
+    shodan-query:
+    - http.html:"v5fmsnet"
+    vendor: advantive
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - v5fmsnet

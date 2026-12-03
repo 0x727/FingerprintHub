@@ -1,0 +1,22 @@
+id: rucio
+info:
+  name: rucio
+  author: cn-kali-team
+  tags: detect,tech,rucio
+  severity: info
+  metadata:
+    fofa-query:
+    - title="rucio"
+    product: rucio
+    shodan-query:
+    - title:"rucio"
+    vendor: rucio
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>rucio.*?</title>

@@ -1,0 +1,22 @@
+id: actual
+info:
+  name: actual
+  author: cn-kali-team
+  tags: detect,tech,actual
+  severity: info
+  metadata:
+    fofa-query:
+    - title="actual"
+    product: actual
+    shodan-query:
+    - http.title:"actual"
+    vendor: actualbudget
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>actual.*?</title>

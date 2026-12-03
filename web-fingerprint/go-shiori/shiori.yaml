@@ -1,0 +1,24 @@
+id: shiori
+info:
+  name: shiori
+  author: cn-kali-team
+  tags: detect,tech,shiori
+  severity: info
+  metadata:
+    fofa-query:
+    - title="shiori - bookmarks manager" || title="login - shiori"
+    product: shiori
+    shodan-query:
+    - http.title:"shiori - bookmarks manager" or http.title:"login - shiori"
+    vendor: go-shiori
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>login - shiori.*?</title>
+    - (?mi)<title[^>]*>shiori - bookmarks manager" or http.title:"login - shiori.*?</title>
+    - (?mi)<title[^>]*>shiori - bookmarks manager.*?</title>

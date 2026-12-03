@@ -1,0 +1,22 @@
+id: richfaces
+info:
+  name: richfaces
+  author: cn-kali-team
+  tags: detect,tech,richfaces
+  severity: info
+  metadata:
+    fofa-query:
+    - body="org.richfaces"
+    product: richfaces
+    shodan-query:
+    - http.html:"org.richfaces"
+    vendor: redhat
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - org.richfaces

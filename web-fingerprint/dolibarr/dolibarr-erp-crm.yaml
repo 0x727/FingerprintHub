@@ -1,0 +1,22 @@
+id: dolibarr-erp-crm
+info:
+  name: dolibarr-erp-crm
+  author: cn-kali-team
+  tags: detect,tech,dolibarr-erp-crm
+  severity: info
+  metadata:
+    fofa-query:
+    - icon_hash="1407809463"
+    product: dolibarr-erp-crm
+    shodan-query:
+    - http.favicon.hash:1407809463
+    vendor: dolibarr
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: favicon
+    hash:
+    - '1407809463'

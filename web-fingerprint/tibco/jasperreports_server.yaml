@@ -1,0 +1,24 @@
+id: jasperreports_server
+info:
+  name: jasperreports_server
+  author: cn-kali-team
+  tags: detect,tech,jasperreports_server
+  severity: info
+  metadata:
+    fofa-query:
+    - title="jaspersoft"
+    google-query:
+    - intitle:"jaspersoft"
+    product: jasperreports_server
+    shodan-query:
+    - http.title:"jaspersoft"
+    vendor: tibco
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>jaspersoft.*?</title>

@@ -1,0 +1,20 @@
+id: wcfm-membership
+info:
+  name: wcfm-membership
+  author: cn-kali-team
+  tags: detect,tech,wcfm-membership
+  severity: info
+  metadata:
+    fofa-query:
+    - body="wc-multivendor-membership"
+    product: wcfm-membership
+    vendor: wclovers
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - wc-multivendor-membership

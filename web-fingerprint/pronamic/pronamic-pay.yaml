@@ -1,0 +1,22 @@
+id: pronamic-pay
+info:
+  name: pronamic-pay
+  author: cn-kali-team
+  tags: detect,tech,pronamic-pay
+  severity: info
+  metadata:
+    fofa-query:
+    - body="/wp-content/plugins/pronamic"
+    product: pronamic-pay
+    shodan-query:
+    - html:"/wp-content/plugins/pronamic"
+    vendor: pronamic
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - /wp-content/plugins/pronamic

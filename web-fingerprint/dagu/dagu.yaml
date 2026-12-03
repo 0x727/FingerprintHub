@@ -1,0 +1,25 @@
+id: dagu
+info:
+  name: dagu
+  author: cn-kali-team
+  tags: detect,tech,dagu
+  severity: info
+  metadata:
+    fofa-query:
+    - icon_hash="1995100989"
+    - icon_hash="-423444574"
+    product: dagu
+    shodan-query:
+    - http.favicon.hash:1995100989
+    - http.favicon.hash:-423444574
+    vendor: dagu
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: favicon
+    hash:
+    - '-423444574'
+    - '1995100989'
