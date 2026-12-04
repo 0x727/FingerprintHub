@@ -1,0 +1,25 @@
+id: koel
+info:
+  name: koel
+  author: cn-kali-team
+  tags: detect,tech,koel
+  severity: info
+  metadata:
+    fofa-query:
+    - body="window.koel" || title="koel"
+    product: koel
+    shodan-query:
+    - http.html:"window.koel"
+    vendor: koel
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - window.koel
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>koel.*?</title>

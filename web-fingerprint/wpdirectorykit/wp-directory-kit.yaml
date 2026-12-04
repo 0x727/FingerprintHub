@@ -1,0 +1,22 @@
+id: wp-directory-kit
+info:
+  name: wp-directory-kit
+  author: cn-kali-team
+  tags: detect,tech,wp-directory-kit
+  severity: info
+  metadata:
+    fofa-query:
+    - body="wpdirectorykit"
+    product: wp-directory-kit
+    shodan-query:
+    - http.html:"wpdirectorykit"
+    vendor: wpdirectorykit
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - wpdirectorykit
