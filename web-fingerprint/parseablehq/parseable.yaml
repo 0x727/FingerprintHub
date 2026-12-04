@@ -1,0 +1,25 @@
+id: parseable
+info:
+  name: parseable
+  author: cn-kali-team
+  tags: detect,tech,parseable
+  severity: info
+  metadata:
+    fofa-query:
+    - title="parseable" || body="parseable log storage"
+    product: parseable
+    shodan-query:
+    - http.title:"parseable"
+    vendor: parseablehq
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - parseable log storage
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>parseable.*?</title>

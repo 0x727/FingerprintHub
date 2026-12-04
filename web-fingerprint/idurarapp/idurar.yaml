@@ -1,0 +1,22 @@
+id: idurar
+info:
+  name: idurar
+  author: cn-kali-team
+  tags: detect,tech,idurar
+  severity: info
+  metadata:
+    fofa-query:
+    - title="idurar"
+    product: idurar
+    shodan-query:
+    - http.html:"idurar"
+    vendor: idurarapp
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - idurar

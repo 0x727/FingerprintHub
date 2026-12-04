@@ -1,0 +1,20 @@
+id: voila
+info:
+  name: voila
+  author: cn-kali-team
+  tags: detect,tech,voila
+  severity: info
+  metadata:
+    fofa-query:
+    - body="voila/templates/"
+    product: voila
+    vendor: voila-dashboards
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - voila/templates/
