@@ -1,0 +1,22 @@
+id: astrbot
+info:
+  name: astrbot
+  author: cn-kali-team
+  tags: detect,tech,astrbot
+  severity: info
+  metadata:
+    fofa-query:
+    - title="astrbot"
+    product: astrbot
+    shodan-query:
+    - http.title:"astrbot"
+    vendor: astrbot
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>astrbot.*?</title>

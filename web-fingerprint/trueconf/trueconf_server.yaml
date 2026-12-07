@@ -1,0 +1,22 @@
+id: trueconf_server
+info:
+  name: trueconf_server
+  author: cn-kali-team
+  tags: detect,tech,trueconf_server
+  severity: info
+  metadata:
+    fofa-query:
+    - title="trueconf server"
+    product: trueconf_server
+    shodan-query:
+    - http.title:"trueconf server"
+    vendor: trueconf
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>trueconf server.*?</title>
