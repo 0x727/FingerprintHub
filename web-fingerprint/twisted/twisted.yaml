@@ -1,0 +1,24 @@
+id: twisted
+info:
+  name: twisted
+  author: cn-kali-team
+  tags: detect,tech,twisted
+  severity: info
+  metadata:
+    fofa-query:
+    - body="twisted" && "python"
+    product: twisted
+    shodan-query:
+    - html:'twisted' html:"python"
+    vendor: twisted
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - python
+    - twisted
+    - twisted' html:"python

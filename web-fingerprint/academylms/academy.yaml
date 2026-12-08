@@ -1,0 +1,22 @@
+id: academy
+info:
+  name: academy
+  author: cn-kali-team
+  tags: detect,tech,academy
+  severity: info
+  metadata:
+    fofa-query:
+    - body="/wp-content/plugins/academy/"
+    product: academy
+    shodan-query:
+    - http.html:"/wp-content/plugins/academy/"
+    vendor: academylms
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - /wp-content/plugins/academy/
