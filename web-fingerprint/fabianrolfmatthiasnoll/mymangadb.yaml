@@ -1,0 +1,20 @@
+id: mymangadb
+info:
+  name: mymangadb
+  author: cn-kali-team
+  tags: detect,tech,mymangadb
+  severity: info
+  metadata:
+    fofa-query:
+    - body="mymangadb"
+    product: mymangadb
+    vendor: fabianrolfmatthiasnoll
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - mymangadb

@@ -1,0 +1,21 @@
+id: wp-staging
+info:
+  name: wp-staging
+  author: cn-kali-team
+  tags: detect,tech,wp-staging
+  severity: info
+  metadata:
+    fofa-query:
+    - body="wpstg-submit" && body="wpstg-pass"
+    product: wp-staging
+    vendor: developer
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - wpstg-pass
+    - wpstg-submit

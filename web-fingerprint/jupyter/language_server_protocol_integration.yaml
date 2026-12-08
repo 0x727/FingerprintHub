@@ -1,0 +1,22 @@
+id: language_server_protocol_integration
+info:
+  name: language_server_protocol_integration
+  author: cn-kali-team
+  tags: detect,tech,language_server_protocol_integration
+  severity: info
+  metadata:
+    fofa-query:
+    - title="jupyterlab"
+    product: language_server_protocol_integration
+    shodan-query:
+    - http.title:"jupyterlab"
+    vendor: jupyter
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>jupyterlab.*?</title>

@@ -1,0 +1,23 @@
+id: nicegui
+info:
+  name: nicegui
+  author: cn-kali-team
+  tags: detect,tech,nicegui
+  severity: info
+  metadata:
+    fofa-query:
+    - body="/_nicegui/" && body="leaflet"
+    product: nicegui
+    shodan-query:
+    - http.html:"/_nicegui/"
+    vendor: zauberzeug
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - /_nicegui/
+    - leaflet

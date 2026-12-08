@@ -1,0 +1,22 @@
+id: bookstack
+info:
+  name: bookstack
+  author: cn-kali-team
+  tags: detect,tech,bookstack
+  severity: info
+  metadata:
+    fofa-query:
+    - body="bookstack" || title="bookstack"
+    product: bookstack
+    shodan-query:
+    - http.html:"bookstack"
+    vendor: bookstackapp
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - bookstack

@@ -1,0 +1,22 @@
+id: nzbget
+info:
+  name: nzbget
+  author: cn-kali-team
+  tags: detect,tech,nzbget
+  severity: info
+  metadata:
+    fofa-query:
+    - title="nzbget" || body="nzbget"
+    product: nzbget
+    shodan-query:
+    - http.title:"nzbget"
+    vendor: nzbget
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - nzbget

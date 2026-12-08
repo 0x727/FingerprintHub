@@ -1,0 +1,27 @@
+id: thehive
+info:
+  name: thehive
+  author: cn-kali-team
+  tags: detect,tech,thehive
+  severity: info
+  metadata:
+    fofa-query:
+    - icon_hash="-1522447915"
+    - title="thehive"
+    product: thehive
+    shodan-query:
+    - http.favicon.hash:-1522447915
+    - http.title:"thehive"
+    vendor: strangebee
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: favicon
+    hash:
+    - '-1522447915'
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>thehive.*?</title>
