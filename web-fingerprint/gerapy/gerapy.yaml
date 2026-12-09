@@ -1,0 +1,22 @@
+id: gerapy
+info:
+  name: gerapy
+  author: cn-kali-team
+  tags: detect,tech,gerapy
+  severity: info
+  metadata:
+    fofa-query:
+    - title="gerapy"
+    product: gerapy
+    shodan-query:
+    - http.title:"gerapy"
+    vendor: gerapy
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>gerapy.*?</title>

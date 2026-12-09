@@ -1,0 +1,22 @@
+id: opencloud
+info:
+  name: opencloud
+  author: cn-kali-team
+  tags: detect,tech,opencloud
+  severity: info
+  metadata:
+    fofa-query:
+    - title="opencloud"
+    product: opencloud
+    shodan-query:
+    - http.title:"opencloud"
+    vendor: opencloud-eu
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>opencloud.*?</title>
