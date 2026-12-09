@@ -1,0 +1,23 @@
+id: ak-sm_800a
+info:
+  name: ak-sm_800a
+  author: cn-kali-team
+  tags: detect,tech,ak-sm_800a
+  severity: info
+  metadata:
+    fofa-query:
+    - body="ak-sm 800a" || server="danfoss sm800a"
+    product: ak-sm_800a
+    shodan-query:
+    - danfoss
+    vendor: danfoss
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - ak-sm 800a
+    - danfoss

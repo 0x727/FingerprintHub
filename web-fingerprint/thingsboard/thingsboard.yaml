@@ -1,0 +1,22 @@
+id: thingsboard
+info:
+  name: thingsboard
+  author: cn-kali-team
+  tags: detect,tech,thingsboard
+  severity: info
+  metadata:
+    fofa-query:
+    - title="thingsboard" || body="thingsboard"
+    product: thingsboard
+    shodan-query:
+    - http.title:"thingsboard"
+    vendor: thingsboard
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - thingsboard

@@ -1,0 +1,22 @@
+id: mopidy
+info:
+  name: mopidy
+  author: cn-kali-team
+  tags: detect,tech,mopidy
+  severity: info
+  metadata:
+    fofa-query:
+    - body="mopidy"
+    product: mopidy
+    shodan-query:
+    - http.html:"mopidy"
+    vendor: mopidy
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - mopidy
