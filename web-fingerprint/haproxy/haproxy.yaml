@@ -1,0 +1,22 @@
+id: haproxy
+info:
+  name: haproxy
+  author: cn-kali-team
+  tags: detect,tech,haproxy
+  severity: info
+  metadata:
+    fofa-query:
+    - body="statistics report for haproxy"
+    product: haproxy
+    shodan-query:
+    - http.html:"statistics report for haproxy"
+    vendor: haproxy
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - statistics report for haproxy
