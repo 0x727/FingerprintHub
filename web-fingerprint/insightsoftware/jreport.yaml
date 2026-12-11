@@ -1,0 +1,22 @@
+id: jreport
+info:
+  name: jreport
+  author: cn-kali-team
+  tags: detect,tech,jreport
+  severity: info
+  metadata:
+    fofa-query:
+    - body="jreport"
+    product: jreport
+    shodan-query:
+    - http.html:"jreport"
+    vendor: insightsoftware
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - jreport

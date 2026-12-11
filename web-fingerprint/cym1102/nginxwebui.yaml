@@ -1,0 +1,22 @@
+id: nginxwebui
+info:
+  name: nginxwebui
+  author: cn-kali-team
+  tags: detect,tech,nginxwebui
+  severity: info
+  metadata:
+    fofa-query:
+    - app="nginxwebui"
+    product: nginxwebui
+    shodan-query:
+    - http.html:"nginxwebui"
+    vendor: cym1102
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - nginxwebui
