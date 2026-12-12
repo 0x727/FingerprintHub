@@ -1,0 +1,25 @@
+id: zitadel
+info:
+  name: zitadel
+  author: cn-kali-team
+  tags: detect,tech,zitadel
+  severity: info
+  metadata:
+    fofa-query:
+    - title="zitadel"
+    product: zitadel
+    shodan-query:
+    - x-zitadel
+    vendor: zitadel
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - x-zitadel
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>zitadel.*?</title>

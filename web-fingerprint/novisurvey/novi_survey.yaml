@@ -1,0 +1,22 @@
+id: novi_survey
+info:
+  name: novi_survey
+  author: cn-kali-team
+  tags: detect,tech,novi_survey
+  severity: info
+  metadata:
+    fofa-query:
+    - body="novisurvey"
+    product: novi_survey
+    shodan-query:
+    - http.html:"novisurvey"
+    vendor: novisurvey
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - novisurvey
