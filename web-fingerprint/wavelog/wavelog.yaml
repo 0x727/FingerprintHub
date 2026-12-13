@@ -1,0 +1,22 @@
+id: wavelog
+info:
+  name: wavelog
+  author: cn-kali-team
+  tags: detect,tech,wavelog
+  severity: info
+  metadata:
+    fofa-query:
+    - body="wavelog"
+    product: wavelog
+    shodan-query:
+    - http.html:"wavelog"
+    vendor: wavelog
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - wavelog
