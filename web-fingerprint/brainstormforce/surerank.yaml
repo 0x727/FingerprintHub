@@ -1,0 +1,22 @@
+id: surerank
+info:
+  name: surerank
+  author: cn-kali-team
+  tags: detect,tech,surerank
+  severity: info
+  metadata:
+    fofa-query:
+    - body="surerank-schema"
+    product: surerank
+    shodan-query:
+    - http.html:"surerank-schema"
+    vendor: brainstormforce
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - surerank-schema

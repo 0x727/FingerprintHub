@@ -1,0 +1,23 @@
+id: onlyoffice
+info:
+  name: onlyoffice
+  author: cn-kali-team
+  tags: detect,tech,onlyoffice
+  severity: info
+  metadata:
+    fofa-query:
+    - body="onlyoffice" && body="__viewstate"
+    product: onlyoffice
+    shodan-query:
+    - http.html:"onlyoffice"
+    vendor: onlyoffice
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - __viewstate
+    - onlyoffice

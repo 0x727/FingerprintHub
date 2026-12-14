@@ -1,0 +1,20 @@
+id: zoom
+info:
+  name: zoom
+  author: cn-kali-team
+  tags: detect,tech,zoom
+  severity: info
+  metadata:
+    fofa-query:
+    - body="/wp-content/plugins/video-conferencing-with-zoom-api"
+    product: zoom
+    vendor: mattermost
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - /wp-content/plugins/video-conferencing-with-zoom-api
