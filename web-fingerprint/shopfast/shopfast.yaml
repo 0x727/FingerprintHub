@@ -15,7 +15,7 @@ http:
   matchers:
   - type: regex
     regex:
-    - <script type="module" src="/_sf/runtime\.[0-9a-f]{12}\.js"></script>
+    - '<script type="module" src="(?:https://assets\.shopfa\.st)?/_sf/runtime\.[0-9a-f]{12}\.js"'
   - type: word
     words:
     - <meta name="sf:page-type"
