@@ -1,0 +1,22 @@
+id: vvveb
+info:
+  name: vvveb
+  author: cn-kali-team
+  tags: detect,tech,vvveb
+  severity: info
+  metadata:
+    fofa-query:
+    - body="vvveb"
+    product: vvveb
+    shodan-query:
+    - http.html:"vvveb"
+    vendor: vvveb
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - vvveb

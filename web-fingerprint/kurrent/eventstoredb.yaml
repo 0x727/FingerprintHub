@@ -1,0 +1,22 @@
+id: eventstoredb
+info:
+  name: eventstoredb
+  author: cn-kali-team
+  tags: detect,tech,eventstoredb
+  severity: info
+  metadata:
+    fofa-query:
+    - body="es-tile.png"
+    product: eventstoredb
+    shodan-query:
+    - http.html:"es-tile.png"
+    vendor: kurrent
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - es-tile.png

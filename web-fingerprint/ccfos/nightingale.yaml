@@ -1,0 +1,22 @@
+id: nightingale
+info:
+  name: nightingale
+  author: cn-kali-team
+  tags: detect,tech,nightingale
+  severity: info
+  metadata:
+    fofa-query:
+    - body="loading nightingale"
+    product: nightingale
+    shodan-query:
+    - http.html:"loading nightingale"
+    vendor: ccfos
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - loading nightingale

@@ -1,0 +1,23 @@
+id: simatic_iot2050
+info:
+  name: simatic_iot2050
+  author: cn-kali-team
+  tags: detect,tech,simatic_iot2050
+  severity: info
+  metadata:
+    fofa-query:
+    - title="node-red"
+    product: simatic_iot2050
+    shodan-query:
+    - http.title:"node-red" port:1880
+    vendor: siemens
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>node-red" port:1880.*?</title>
+    - (?mi)<title[^>]*>node-red.*?</title>

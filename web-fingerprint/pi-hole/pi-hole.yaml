@@ -1,0 +1,22 @@
+id: pi-hole
+info:
+  name: pi-hole
+  author: cn-kali-team
+  tags: detect,tech,pi-hole
+  severity: info
+  metadata:
+    fofa-query:
+    - title="pi-hole"
+    product: pi-hole
+    shodan-query:
+    - title:"pi-hole"
+    vendor: pi-hole
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>pi-hole.*?</title>

@@ -1,0 +1,22 @@
+id: nanomq
+info:
+  name: nanomq
+  author: cn-kali-team
+  tags: detect,tech,nanomq
+  severity: info
+  metadata:
+    fofa-query:
+    - 'port="8081" && body="background-color: gray; color: white; padding: 7px"'
+    product: nanomq
+    shodan-query:
+    - 'port:8081 http.html:"background-color: gray; color: white; padding: 7px"'
+    vendor: emqx
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - 'background-color: gray; color: white; padding: 7px'
