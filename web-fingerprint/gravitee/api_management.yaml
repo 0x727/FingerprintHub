@@ -1,0 +1,22 @@
+id: api_management
+info:
+  name: api_management
+  author: cn-kali-team
+  tags: detect,tech,api_management
+  severity: info
+  metadata:
+    fofa-query:
+    - body="gravitee-logo-cyan.svg"
+    product: api_management
+    shodan-query:
+    - http.html:"gravitee-logo-cyan.svg"
+    vendor: gravitee
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - gravitee-logo-cyan.svg

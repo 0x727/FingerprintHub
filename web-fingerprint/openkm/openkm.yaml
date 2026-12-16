@@ -1,0 +1,22 @@
+id: openkm
+info:
+  name: openkm
+  author: cn-kali-team
+  tags: detect,tech,openkm
+  severity: info
+  metadata:
+    fofa-query:
+    - title="openkm" || body="openkm"
+    product: openkm
+    shodan-query:
+    - http.title:"openkm"
+    vendor: openkm
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - openkm

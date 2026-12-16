@@ -1,0 +1,22 @@
+id: terminusdb
+info:
+  name: terminusdb
+  author: cn-kali-team
+  tags: detect,tech,terminusdb
+  severity: info
+  metadata:
+    fofa-query:
+    - body="@terminusdb"
+    product: terminusdb
+    shodan-query:
+    - http.html:"@terminusdb"
+    vendor: terminusdb
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - '@terminusdb'

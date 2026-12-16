@@ -1,0 +1,22 @@
+id: openl_tablets
+info:
+  name: openl_tablets
+  author: cn-kali-team
+  tags: detect,tech,openl_tablets
+  severity: info
+  metadata:
+    fofa-query:
+    - title="openl studio"
+    product: openl_tablets
+    shodan-query:
+    - http.title:"openl studio"
+    vendor: openl-tablets
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>openl studio.*?</title>

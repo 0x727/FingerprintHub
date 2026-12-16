@@ -1,0 +1,25 @@
+id: domoticz
+info:
+  name: domoticz
+  author: cn-kali-team
+  tags: detect,tech,domoticz
+  severity: info
+  metadata:
+    fofa-query:
+    - icon_hash="90680708"
+    - icon_hash="1786752597"
+    product: domoticz
+    shodan-query:
+    - http.favicon.hash:90680708
+    - http.favicon.hash:1786752597
+    vendor: domoticz
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: favicon
+    hash:
+    - '1786752597'
+    - '90680708'

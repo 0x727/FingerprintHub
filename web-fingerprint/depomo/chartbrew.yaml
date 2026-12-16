@@ -1,0 +1,22 @@
+id: chartbrew
+info:
+  name: chartbrew
+  author: cn-kali-team
+  tags: detect,tech,chartbrew
+  severity: info
+  metadata:
+    fofa-query:
+    - body="chartbrew"
+    product: chartbrew
+    shodan-query:
+    - http.html:"chartbrew"
+    vendor: depomo
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - chartbrew

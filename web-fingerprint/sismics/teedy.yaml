@@ -1,0 +1,22 @@
+id: teedy
+info:
+  name: teedy
+  author: cn-kali-team
+  tags: detect,tech,teedy
+  severity: info
+  metadata:
+    fofa-query:
+    - title="teedy"
+    product: teedy
+    shodan-query:
+    - http.title:"teedy"
+    vendor: sismics
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>teedy.*?</title>

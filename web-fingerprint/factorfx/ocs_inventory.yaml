@@ -1,0 +1,25 @@
+id: ocs_inventory
+info:
+  name: ocs_inventory
+  author: cn-kali-team
+  tags: detect,tech,ocs_inventory
+  severity: info
+  metadata:
+    fofa-query:
+    - title="ocs inventory" || body="ocsreports"
+    product: ocs_inventory
+    shodan-query:
+    - http.title:"ocs inventory"
+    vendor: factorfx
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - ocsreports
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>ocs inventory.*?</title>

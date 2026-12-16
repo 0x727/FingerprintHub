@@ -1,0 +1,25 @@
+id: statping-ng
+info:
+  name: statping-ng
+  author: cn-kali-team
+  tags: detect,tech,statping-ng
+  severity: info
+  metadata:
+    fofa-query:
+    - body="statping_container" || title="statping"
+    product: statping-ng
+    shodan-query:
+    - http.html:"statping_container"
+    vendor: statping-ng
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - statping_container
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>statping.*?</title>
