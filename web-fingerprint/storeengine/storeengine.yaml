@@ -1,0 +1,22 @@
+id: storeengine
+info:
+  name: storeengine
+  author: cn-kali-team
+  tags: detect,tech,storeengine
+  severity: info
+  metadata:
+    fofa-query:
+    - body="/wp-content/plugins/storeengine/"
+    product: storeengine
+    shodan-query:
+    - http.html:"/wp-content/plugins/storeengine/"
+    vendor: storeengine
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - /wp-content/plugins/storeengine/

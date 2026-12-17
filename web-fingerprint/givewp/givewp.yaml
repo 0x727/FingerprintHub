@@ -1,0 +1,22 @@
+id: givewp
+info:
+  name: givewp
+  author: cn-kali-team
+  tags: detect,tech,givewp
+  severity: info
+  metadata:
+    fofa-query:
+    - body="/wp-content/plugins/give/"
+    product: givewp
+    shodan-query:
+    - http.html:"/wp-content/plugins/give/"
+    vendor: givewp
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - /wp-content/plugins/give/

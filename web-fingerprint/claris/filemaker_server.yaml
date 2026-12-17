@@ -1,0 +1,22 @@
+id: filemaker_server
+info:
+  name: filemaker_server
+  author: cn-kali-team
+  tags: detect,tech,filemaker_server
+  severity: info
+  metadata:
+    fofa-query:
+    - title="claris filemaker"
+    product: filemaker_server
+    shodan-query:
+    - title:"claris filemaker"
+    vendor: claris
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>claris filemaker.*?</title>
