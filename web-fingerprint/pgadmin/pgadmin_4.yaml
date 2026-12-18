@@ -1,0 +1,22 @@
+id: pgadmin_4
+info:
+  name: pgadmin_4
+  author: cn-kali-team
+  tags: detect,tech,pgadmin_4
+  severity: info
+  metadata:
+    fofa-query:
+    - title="pgadmin"
+    product: pgadmin_4
+    shodan-query:
+    - http.title:"pgadmin"
+    vendor: pgadmin
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>pgadmin.*?</title>

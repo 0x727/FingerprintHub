@@ -1,0 +1,23 @@
+id: flask-monitoringdashboard
+info:
+  name: flask-monitoringdashboard
+  author: cn-kali-team
+  tags: detect,tech,flask-monitoringdashboard
+  severity: info
+  metadata:
+    fofa-query:
+    - body="ng-app=\"fmdapp\""
+    product: flask-monitoringdashboard
+    shodan-query:
+    - http.html:"fmdapp"
+    vendor: flask-dashboard
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - fmdapp
+    - ng-app=fmdapp

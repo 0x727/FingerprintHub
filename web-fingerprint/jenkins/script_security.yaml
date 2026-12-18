@@ -1,0 +1,22 @@
+id: script_security
+info:
+  name: script_security
+  author: cn-kali-team
+  tags: detect,tech,script_security
+  severity: info
+  metadata:
+    fofa-query:
+    - icon_hash=81586312
+    product: script_security
+    shodan-query:
+    - product:"jenkins"
+    vendor: jenkins
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: favicon
+    hash:
+    - '81586312'

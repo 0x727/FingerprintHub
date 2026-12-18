@@ -1,0 +1,22 @@
+id: com_booking
+info:
+  name: com_booking
+  author: cn-kali-team
+  tags: detect,tech,com_booking
+  severity: info
+  metadata:
+    fofa-query:
+    - body="com_booking"
+    product: com_booking
+    shodan-query:
+    - http.html:"com_booking"
+    vendor: artio
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - com_booking
