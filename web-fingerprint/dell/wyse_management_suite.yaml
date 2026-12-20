@@ -1,0 +1,22 @@
+id: wyse_management_suite
+info:
+  name: wyse_management_suite
+  author: cn-kali-team
+  tags: detect,tech,wyse_management_suite
+  severity: info
+  metadata:
+    fofa-query:
+    - title="wyse management suite"
+    product: wyse_management_suite
+    shodan-query:
+    - http.title:"wyse management suite"
+    vendor: dell
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>wyse management suite.*?</title>
