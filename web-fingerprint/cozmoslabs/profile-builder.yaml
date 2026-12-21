@@ -1,0 +1,22 @@
+id: profile-builder
+info:
+  name: profile-builder
+  author: cn-kali-team
+  tags: detect,tech,profile-builder
+  severity: info
+  metadata:
+    fofa-query:
+    - body="wp-content/plugins/profile-builder"
+    product: profile-builder
+    shodan-query:
+    - http.html:"wp-content/plugins/profile-builder"
+    vendor: cozmoslabs
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - wp-content/plugins/profile-builder

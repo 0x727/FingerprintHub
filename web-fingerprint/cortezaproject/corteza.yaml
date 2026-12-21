@@ -1,0 +1,22 @@
+id: corteza
+info:
+  name: corteza
+  author: cn-kali-team
+  tags: detect,tech,corteza
+  severity: info
+  metadata:
+    fofa-query:
+    - body="corteza doesn't work properly without javascript enabled"
+    product: corteza
+    shodan-query:
+    - html:"corteza doesn't work properly without javascript enabled"
+    vendor: cortezaproject
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - corteza doesn't work properly without javascript enabled
