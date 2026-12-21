@@ -1,0 +1,20 @@
+id: oneview
+info:
+  name: oneview
+  author: cn-kali-team
+  tags: detect,tech,oneview
+  severity: info
+  metadata:
+    product: oneview
+    shodan-query:
+    - html:"hpe" html:"oneview"
+    vendor: hpe
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - hpe" html:"oneview
