@@ -1,0 +1,23 @@
+id: faveo-helpdesk
+info:
+  name: faveo-helpdesk
+  author: cn-kali-team
+  tags: detect,tech,faveo-helpdesk
+  severity: info
+  metadata:
+    fofa-query:
+    - body="lb-faveo"
+    product: faveo-helpdesk
+    shodan-query:
+    - http.html:"faveo"
+    vendor: faveosuite
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - faveo
+    - lb-faveo

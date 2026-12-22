@@ -1,0 +1,26 @@
+id: ebs
+info:
+  name: ebs
+  author: cn-kali-team
+  tags: detect,tech,ebs
+  severity: info
+  metadata:
+    fofa-query:
+    - body="oa_html"
+    - body="oa_html" && body="e-business"
+    product: ebs
+    shodan-query:
+    - html:"oa_html"
+    - http.html:"oa_html" http.html:"e-business"
+    vendor: oracle
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - e-business
+    - oa_html
+    - oa_html" http.html:"e-business

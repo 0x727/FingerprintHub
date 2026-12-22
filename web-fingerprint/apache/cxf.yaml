@@ -1,0 +1,20 @@
+id: cxf
+info:
+  name: cxf
+  author: cn-kali-team
+  tags: detect,tech,cxf
+  severity: info
+  metadata:
+    product: cxf
+    shodan-query:
+    - html:"apache cxf"
+    vendor: apache
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - apache cxf

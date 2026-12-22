@@ -1,0 +1,22 @@
+id: mediawiki-externaldata
+info:
+  name: mediawiki-externaldata
+  author: cn-kali-team
+  tags: detect,tech,mediawiki-externaldata
+  severity: info
+  metadata:
+    fofa-query:
+    - body="powered by mediawiki"
+    product: mediawiki-externaldata
+    shodan-query:
+    - http.html:"powered by mediawiki"
+    vendor: wikimediafoundation
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - powered by mediawiki
