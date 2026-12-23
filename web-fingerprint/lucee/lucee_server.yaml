@@ -1,0 +1,22 @@
+id: lucee_server
+info:
+  name: lucee_server
+  author: cn-kali-team
+  tags: detect,tech,lucee_server
+  severity: info
+  metadata:
+    fofa-query:
+    - title="lucee"
+    product: lucee_server
+    shodan-query:
+    - http.title:"lucee"
+    vendor: lucee
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>lucee.*?</title>

@@ -1,0 +1,22 @@
+id: atomic-server
+info:
+  name: atomic-server
+  author: cn-kali-team
+  tags: detect,tech,atomic-server
+  severity: info
+  metadata:
+    fofa-query:
+    - body="atomicdata.dev"
+    product: atomic-server
+    shodan-query:
+    - http.html:"atomicdata.dev"
+    vendor: ontola
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - atomicdata.dev

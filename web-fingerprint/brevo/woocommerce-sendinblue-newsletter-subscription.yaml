@@ -1,0 +1,22 @@
+id: woocommerce-sendinblue-newsletter-subscription
+info:
+  name: woocommerce-sendinblue-newsletter-subscription
+  author: cn-kali-team
+  tags: detect,tech,woocommerce-sendinblue-newsletter-subscription
+  severity: info
+  metadata:
+    fofa-query:
+    - body="woocommerce-sendinblue"
+    product: woocommerce-sendinblue-newsletter-subscription
+    shodan-query:
+    - http.html:"woocommerce-sendinblue"
+    vendor: brevo
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - woocommerce-sendinblue
