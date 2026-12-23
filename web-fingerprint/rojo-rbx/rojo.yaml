@@ -1,0 +1,22 @@
+id: rojo
+info:
+  name: rojo
+  author: cn-kali-team
+  tags: detect,tech,rojo
+  severity: info
+  metadata:
+    fofa-query:
+    - port="34872" && title="rojo live server"
+    product: rojo
+    shodan-query:
+    - port:34872 http.title:"rojo live server"
+    vendor: rojo-rbx
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>rojo live server.*?</title>
