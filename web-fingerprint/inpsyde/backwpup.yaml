@@ -1,0 +1,20 @@
+id: backwpup
+info:
+  name: backwpup
+  author: cn-kali-team
+  tags: detect,tech,backwpup
+  severity: info
+  metadata:
+    fofa-query:
+    - body="/wp-content/plugins/backwpup/"
+    product: backwpup
+    vendor: inpsyde
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - /wp-content/plugins/backwpup/
