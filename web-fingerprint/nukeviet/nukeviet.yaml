@@ -1,0 +1,22 @@
+id: nukeviet
+info:
+  name: nukeviet
+  author: cn-kali-team
+  tags: detect,tech,nukeviet
+  severity: info
+  metadata:
+    fofa-query:
+    - body="nukeviet"
+    product: nukeviet
+    shodan-query:
+    - http.html:"nukeviet"
+    vendor: nukeviet
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: word
+    words:
+    - nukeviet
