@@ -1,0 +1,22 @@
+id: phpnuxbill
+info:
+  name: phpnuxbill
+  author: cn-kali-team
+  tags: detect,tech,phpnuxbill
+  severity: info
+  metadata:
+    fofa-query:
+    - title="phpnuxbill"
+    product: phpnuxbill
+    shodan-query:
+    - http.title:"phpnuxbill"
+    vendor: hotspotbilling
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>phpnuxbill.*?</title>

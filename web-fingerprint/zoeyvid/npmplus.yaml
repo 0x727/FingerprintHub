@@ -1,0 +1,22 @@
+id: npmplus
+info:
+  name: npmplus
+  author: cn-kali-team
+  tags: detect,tech,npmplus
+  severity: info
+  metadata:
+    fofa-query:
+    - title="npmplus"
+    product: npmplus
+    shodan-query:
+    - http.title:"npmplus"
+    vendor: zoeyvid
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: regex
+    regex:
+    - (?mi)<title[^>]*>npmplus.*?</title>

@@ -1,0 +1,22 @@
+id: snipe-it
+info:
+  name: snipe-it
+  author: cn-kali-team
+  tags: detect,tech,snipe-it
+  severity: info
+  metadata:
+    fofa-query:
+    - header="snipeit_session"
+    product: snipe-it
+    shodan-query:
+    - http.favicon.hash:431627549
+    vendor: grokability
+    verified: true
+http:
+- method: GET
+  path:
+  - '{{BaseURL}}/'
+  matchers:
+  - type: favicon
+    hash:
+    - '431627549'
